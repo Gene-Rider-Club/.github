@@ -1,0 +1,17 @@
+name: Workshop / Biotech 101 Speaker Request (SOP-03)
+description: Propose a technical workshop, NGS bootcamp, or alumni talk.
+title: "[Event] <Topic or Speaker Name>"
+labels: ["event", "workshop"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Session Title & Target Audience
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Speaker / Instructor & Learning Outcomes
+    validations:
+      required: true

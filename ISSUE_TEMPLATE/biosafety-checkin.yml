@@ -1,0 +1,29 @@
+name: Pre-Project Biosafety Check-In (Mandatory Week-3 Gate)
+description: Submit your iGEM-aligned safety review before starting any wet-lab or biological work.
+title: "[Safety Gate] <Project Name>"
+labels: ["biosafety", "gate-review"]
+body:
+  - type: input
+    id: repo_url
+    attributes:
+      label: Project Repository URL
+    validations:
+      required: true
+  - type: input
+    id: faculty_supervisor
+    attributes:
+      label: Supervising MBGE/CBSH Faculty Member & Lab
+    validations:
+      required: true
+  - type: textarea
+    id: organisms
+    attributes:
+      label: Organisms, Strains, Genetic Parts & Reagents
+    validations:
+      required: true
+  - type: textarea
+    id: containment
+    attributes:
+      label: PPE, Containment & Waste Disposal Plan
+    validations:
+      required: true

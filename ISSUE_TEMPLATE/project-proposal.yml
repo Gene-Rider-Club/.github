@@ -1,0 +1,32 @@
+name: Project Sprint Proposal (SOP-01)
+description: Pitch a 10-week wet-lab, bio-hardware, comp-bio/NGS, or bio-translation sprint project.
+title: "[Proposal] <Short Project Title>"
+labels: ["proposal", "sprint"]
+body:
+  - type: dropdown
+    id: division
+    attributes:
+      label: Primary Division
+      options:
+        - Division 1 — Wet-Lab, SynBio & Bio-Hardware
+        - Division 2 — Computational Biology, Bioinformatics & AI
+        - Division 3 — Bio-Translation, Consulting & Venture
+        - Division 5 — Outreach, Sci-Comm & Human Practices
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement & Hypothesis
+    validations:
+      required: true
+  - type: dropdown
+    id: biosafety_level
+    attributes:
+      label: Expected Biosafety Scope
+      options:
+        - Dry-Lab / Computational Only
+        - Wet-Lab BSL-1 (White-List)
+        - Faculty PI-Supervised Research Protocol
+    validations:
+      required: true
